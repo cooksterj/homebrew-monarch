@@ -1,25 +1,25 @@
 class Monarch < Formula
   desc "An attention-first terminal multiplexer for AI coding agents"
   homepage "https://github.com/cooksterj/monarch"
-  version "0.1.8"
+  version "0.1.9"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/cooksterj/monarch/releases/download/v0.1.8/monarch-mux-aarch64-apple-darwin.tar.xz"
-      sha256 "34acae5ec9c594e6d95783eb8e54b8527496c1f9ee8f62cf95926c112a62f4fe"
+      url "https://github.com/cooksterj/monarch/releases/download/v0.1.9/monarch-mux-aarch64-apple-darwin.tar.xz"
+      sha256 "8378e601dd5223f7b475be21200d9b734049af64b08a5b2dee2fc3a22b00090f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cooksterj/monarch/releases/download/v0.1.8/monarch-mux-x86_64-apple-darwin.tar.xz"
-      sha256 "5d455035765573dc13fa18594a937afc699db51f9f1da0990309e3930fe5d202"
+      url "https://github.com/cooksterj/monarch/releases/download/v0.1.9/monarch-mux-x86_64-apple-darwin.tar.xz"
+      sha256 "6b6f5822c5bb38fa052c5359e9c7091ae85bc0bdebdb067effb9188e065ceef3"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/cooksterj/monarch/releases/download/v0.1.8/monarch-mux-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "9c067e7477e5ec9b1af0bddd50533b19b9793624308d2352faa66a0bf51519db"
+      url "https://github.com/cooksterj/monarch/releases/download/v0.1.9/monarch-mux-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "dcc0d176898a6564a83db02bd89b4d0cd547e3a8d8664f6e29b06c098c708421"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cooksterj/monarch/releases/download/v0.1.8/monarch-mux-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "e7003bce0db1959c7c2b79f8bde4895aa2ed03ea7d543fe1268c9410d9c8f75d"
+      url "https://github.com/cooksterj/monarch/releases/download/v0.1.9/monarch-mux-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "d233d39aeaefbcebb4e7eaa488889062b68c649c56d3aed4df95b75dccde13bd"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
